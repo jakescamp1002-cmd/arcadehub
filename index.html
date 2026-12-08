@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ArcadeHub | Play Games</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🎮 Arcade<span>Hub</span></div>
+    <nav>
+      <a href="#games">Games</a>
+      <a href="#originals">Originals</a>
+      <a href="#explore">Explore</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="tag">YOUR PERSONAL GAME COLLECTION</p>
+      <h1>LEVEL UP YOUR<br><span>FREE TIME.</span></h1>
+      <p>Discover games, challenge yourself, and have fun.</p>
+      <a class="play-button" href="#games">Explore Games →</a>
+    </section>
+
+    <section id="games">
+      <div class="section-heading">
+        <h2>🎯 Game Library</h2>
+        <input id="search" placeholder="Search games..." />
+      </div>
+      <div class="games-grid" id="game-list"></div>
+    </section>
+
+    <section id="originals">
+      <h2>✨ ArcadeHub Originals</h2>
+      <div class="games-grid">
+        <article class="game-card">
+          <div class="game-art green">🐍</div>
+          <h3>Snake</h3>
+          <p>Collect food and grow your snake!</p>
+          <button onclick="openSnake()">Play Now</button>
+        </article>
+        <article class="game-card">
+          <div class="game-art purple">🧠</div>
+          <h3>Memory Match</h3>
+          <p>Test your memory with matching cards.</p>
+          <button onclick="openMemory()">Play Now</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="explore">
+      <h2>🌎 Explore More Games</h2>
+      <div class="external-links">
+        <a href="https://poki.com/" target="_blank" rel="noopener">Poki ↗</a>
+        <a href="https://www.crazygames.com/" target="_blank" rel="noopener">CrazyGames ↗</a>
+        <a href="https://itch.io/games/html5" target="_blank" rel="noopener">itch.io ↗</a>
+      </div>
+    </section>
+
+    <section id="game-area" class="game-area" hidden>
+      <div class="section-heading">
+        <h2 id="game-title">Game</h2>
+        <button onclick="closeGame()">Close Game ✕</button>
+      </div>
+      <div id="game-content"></div>
+    </section>
+  </main>
+
+  <footer>ARCADEHUB © 2026 · MADE FOR FUN</footer>
+  <script src="script.js"></script>
+</body>
+</html>
